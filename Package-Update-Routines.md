@@ -14,70 +14,70 @@ Use your IDE or a command-line tool to search for instances where Werkzeug is im
 
 ```sh
 grep -r "import werkzeug" /path/to/your/project
-grep -r "from werkzeug" /path/to/your/project
+grep -r "from werkzeug" /path/to/your/project´´´
 
-Dependency Tree
+### Dependency Tree
 
 Generate a dependency tree to see which packages depend on Werkzeug. This can be done using tools like pipdeptree.
 
-Install pipdeptree if you haven't already:
+```Install pipdeptree if you haven't already:
 
 sh
 
-pip install pipdeptree
+pip install pipdeptree```
 
 Then run:
 
-sh
+```sh
 
-pipdeptree --freeze | grep -i werkzeug
+pipdeptree --freeze | grep -i werkzeug```
 
-2. Runtime Analysis
+## 2. Runtime Analysis
 Logging Imports
 
 Modify your application to log when Werkzeug is imported and trace back to see which parts of your code triggered the import.
 Dynamic Analysis Tools
 
 Use tools like strace or ptrace to trace system calls and signals, identifying where Werkzeug modules are loaded at runtime.
-3. Code Review
+## 3. Code Review
 Review Middleware and Extensions
 
 If you use Flask or any other web framework, check the middleware and extensions used. Many Flask extensions rely on Werkzeug.
 Custom Middlewares
 
 Look for custom middlewares, request handlers, or utilities that might depend on Werkzeug for HTTP handling, request parsing, etc.
-4. Automated Dependency Scanners
+## 4. Automated Dependency Scanners
 Dependency Scanning Tools
 
 Use automated tools like pydeps, pyreverse, or pip-audit to scan your codebase for dependencies.
 
-Install pydeps if you haven't already:
+```Install pydeps if you haven't already:
 
 sh
 
-pip install pydeps
+pip install pydeps```
 
 Then run:
 
-sh
+```sh
 
-pydeps /path/to/your/project --show-deps
+pydeps /path/to/your/project --show-deps```
 
 Example with grep
 
 Let's assume your project directory is /my_project. You can use the following grep commands:
 
-sh
+```sh
 
 grep -r "import werkzeug" /my_project
-grep -r "from werkzeug" /my_project
+grep -r "from werkzeug" /my_project```
 
 This will list all the files and lines where Werkzeug is imported.
 Example with pipdeptree
 
 Install pipdeptree if you haven't already:
 
-sh
+```sh
 
 pip install pipdeptree
 
@@ -85,7 +85,7 @@ Then run:
 
 sh
 
-pipdeptree --freeze | grep -i werkzeug
+pipdeptree --freeze | grep -i werkzeug```
 
 This will show you the dependency tree with all packages that depend on Werkzeug.
 Reviewing Flask Extensions
