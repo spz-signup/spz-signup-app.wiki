@@ -8,4 +8,5 @@ Here, the working processes should be explained to make it easier for beginners 
 
 # Workflows
 
+[SSH Key Setup](https://github.com/spz-signup/spz-signup-app/wiki/SSH-Setup)
 [Werkzeug Update Routine](https://github.com/spz-signup/spz-signup-app/wiki/Package-Update-Routines)
