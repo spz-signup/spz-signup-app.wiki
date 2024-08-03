@@ -6,7 +6,9 @@ Here, the working processes should be explained to make it easier for beginners 
 
 - [ ] write Instructions
 
+# Connect to SPZ Remote Server
+- [SSH Key Setup](https://github.com/spz-signup/spz-signup-app/wiki/SSH-Setup)
+
 # Workflows
 
-[SSH Key Setup](https://github.com/spz-signup/spz-signup-app/wiki/SSH-Setup)
-[Werkzeug Update Routine](https://github.com/spz-signup/spz-signup-app/wiki/Package-Update-Routines)
+- [Werkzeug Update Routine](https://github.com/spz-signup/spz-signup-app/wiki/Package-Update-Routines)
