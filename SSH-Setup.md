@@ -101,12 +101,12 @@ If you are using Windows, it is probably necessary to specify which ssh key you 
 Therefore, use the following extended command:
 
 ```bash
-ssh -i "ssh-25519" your-host-name
+ssh -i "path/to/privateKey" your-host-name
 ```
 
 You can also permanently define a specific key for a specific connection in the `config` file
 
 ```bash
-Host example.com
-	IdentityFile /path/to/keyfile
+host your-host-name
+	IdentityFile /path/to/privateKey
 ```
