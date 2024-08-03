@@ -110,3 +110,5 @@ You can also permanently define a specific key for a specific connection in the 
 host your-host-name
 	IdentityFile /path/to/privateKey
 ```
+
+Just add this line after the user line to preselect a specific private key with a server connection. 
