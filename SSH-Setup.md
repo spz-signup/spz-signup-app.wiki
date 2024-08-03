@@ -56,7 +56,57 @@ On Windows 10/11 and Windows Server 2019/2022, the OpenSSH client is installed a
 Find additional information check [here](https://woshub.com/using-ssh-key-based-authentication-on-windows/).
 
 # Connect to a server using ssh
+You can use the ssh key pair (private and public) now to authenticate and connect to a server. 
+To connect remotely to a server like the spz database server hosted in the SCC KIT network, it is recommended to establish a config file. 
 
-## Linux
+```bash
+cd `$HOME/.ssh`
+```
+
+```bash
+touch config
+```
+
+```bash
+nano config
+```
+
+Fill out the server configuration information
+
+```bash
+host your-host-name
+	HostName address.to.server
+	Port 00
+	User user
+```
+
+(Ask the admins for the connection information to the spz server)
+
+After successfully defining the server configuration you can connect to the server:
+
+```bash
+ssh your-host-name
+```
+At the first connection the fingerprint of the connection is not known. Confirm to add the connection to known hosts.
+If the admins have added your key successfully to the authorized keys on the spz server, you should afterwards be able to connect.
+
+You should see that you are now in the command prompt of the server and not on your local computer anymore:
+
+```bash
+# user @ spz-server in ~ [2:01:16]
+```
 
 ## Windows
+If you are using Windows, it is probably necessary to specify which ssh key you want to use for the connection.
+Therefore, use the following extended command:
+
+```bash
+ssh -i "ssh-25519" your-host-name
+```
+
+You can also permanently define a specific key for a specific connection in the `config` file
+
+```bash
+Host example.com
+	IdentityFile /path/to/keyfile
+```
